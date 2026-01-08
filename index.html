@@ -59,11 +59,57 @@
         a:hover {
             text-decoration: underline;
         }
+
+            .crazy-title {
+        font-size: 2.8rem;
+        text-align: center;
+        margin: 40px 0 50px;
+        font-weight: 900;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+
+        background: linear-gradient(
+            270deg,
+            #ff0080,
+            #7928ca,
+            #00c6ff,
+            #00ff88,
+            #ffe600,
+            #ff6600
+        );
+        background-size: 1200% 1200%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+        animation: rainbowFlow 6s ease infinite,
+                   glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes rainbowFlow {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    @keyframes glow {
+        from {
+            text-shadow:
+                0 0 5px rgba(255, 0, 128, 0.4),
+                0 0 15px rgba(121, 40, 202, 0.4);
+        }
+        to {
+            text-shadow:
+                0 0 15px rgba(0, 255, 136, 0.8),
+                0 0 30px rgba(0, 198, 255, 0.8);
+        }
+    }
     </style>
 </head>
 <body>
 
-    <h1>📚 Okuduğum Kitaplar & Özetler</h1>
+    <h1 class="crazy-title">
+    MALİ'NİN MUAZZAM KİTAP EVRENİNE HOŞ GELMEDİNİZ
+</h1>
     <p>
         Bu sayfada okuduğum kitapların kısa özetlerini, önemli fikirlerini ve kişisel notlarımı paylaşıyorum.
     </p>
