@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kitap Özetlerim</title>
+    <title>Mali'nin Muazzam Kitap Evreni</title>
 
-    <!-- Basit stil -->
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
@@ -17,14 +16,59 @@
             color: #333;
         }
 
-        h1, h2, h3 {
-            color: #222;
+        /* JAN JANLI ANA BAŞLIK */
+        .crazy-title {
+            font-size: 2.6rem;
+            text-align: center;
+            margin: 40px 0 50px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+
+            background: linear-gradient(
+                270deg,
+                #ff0080,
+                #7928ca,
+                #00c6ff,
+                #00ff88,
+                #ffe600,
+                #ff6600
+            );
+            background-size: 1200% 1200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            animation: rainbowFlow 6s ease infinite,
+                       glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes rainbowFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow:
+                    0 0 5px rgba(255, 0, 128, 0.4),
+                    0 0 15px rgba(121, 40, 202, 0.4);
+            }
+            to {
+                text-shadow:
+                    0 0 15px rgba(0, 255, 136, 0.8),
+                    0 0 30px rgba(0, 198, 255, 0.8);
+            }
         }
 
         h2 {
             border-bottom: 2px solid #ddd;
             padding-bottom: 5px;
-            margin-top: 50px;
+            margin-top: 60px;
+        }
+
+        h3 {
+            margin-top: 25px;
         }
 
         ul {
@@ -32,7 +76,7 @@
         }
 
         .book-list li {
-            margin-bottom: 8px;
+            margin-bottom: 15px;
         }
 
         .book-meta {
@@ -44,13 +88,6 @@
             margin-bottom: 25px;
         }
 
-        footer {
-            margin-top: 60px;
-            font-size: 0.85em;
-            color: #777;
-            text-align: center;
-        }
-
         a {
             color: #0366d6;
             text-decoration: none;
@@ -60,117 +97,112 @@
             text-decoration: underline;
         }
 
-            .crazy-title {
-        font-size: 2.8rem;
-        text-align: center;
-        margin: 40px 0 50px;
-        font-weight: 900;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-
-        background: linear-gradient(
-            270deg,
-            #ff0080,
-            #7928ca,
-            #00c6ff,
-            #00ff88,
-            #ffe600,
-            #ff6600
-        );
-        background-size: 1200% 1200%;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-
-        animation: rainbowFlow 6s ease infinite,
-                   glow 2s ease-in-out infinite alternate;
-    }
-
-    @keyframes rainbowFlow {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
-    }
-
-    @keyframes glow {
-        from {
-            text-shadow:
-                0 0 5px rgba(255, 0, 128, 0.4),
-                0 0 15px rgba(121, 40, 202, 0.4);
+        footer {
+            margin-top: 80px;
+            font-size: 0.85em;
+            color: #777;
+            text-align: center;
         }
-        to {
-            text-shadow:
-                0 0 15px rgba(0, 255, 136, 0.8),
-                0 0 30px rgba(0, 198, 255, 0.8);
-        }
-    }
     </style>
 </head>
 <body>
 
     <h1 class="crazy-title">
-    MALİ'NİN MUAZZAM KİTAP EVRENİNE HOŞ GELMEDİNİZ
-</h1>
+        MALİ'NİN MUAZZAM KİTAP EVRENİNE HOŞ GELMEDİNİZ
+    </h1>
+
     <p>
-        Bu sayfada okuduğum kitapların kısa özetlerini, önemli fikirlerini ve kişisel notlarımı paylaşıyorum.
+        Bu sayfada okuduğum ve okuyacağım kitapların özetlerini,
+        dikkat çeken noktalarını ve kişisel yorumlarımı paylaşıyorum.
     </p>
 
     <!-- KİTAP LİSTESİ -->
-    <h2>Kitap Listesi</h2>
+    <h2>📚 Kitap Listesi</h2>
     <ul class="book-list">
-        <li><a href="#kitap-1">Kitap Adı 1 – Yazar</a></li>
-        <li><a href="#kitap-2">Kitap Adı 2 – Yazar</a></li>
-        <li><a href="#kitap-3">Kitap Adı 3 – Yazar</a></li>
+        <li>
+            <a href="#ulysses-1">Ulysses Moore: Taşların Muhafızları</a>
+            <div class="book-meta">
+                Pierdomenico Baccalario · 256 sayfa · 01.01.2026 · <strong>Okunuyor</strong>
+            </div>
+        </li>
+        <li>
+            <a href="#yuan-huan">Yuan Huan'ın Kulübesi</a>
+            <div class="book-meta">
+                Miyase Sertbarut · 135 sayfa · 11.01.2026 · Okunacak
+            </div>
+        </li>
+        <li>
+            <a href="#messi">Sahanın Yıldızları: Messi</a>
+            <div class="book-meta">
+                Harry Coninx · 114 sayfa · 17.01.2026 · Okunacak
+            </div>
+        </li>
+        <li>
+            <a href="#ulysses-2">Ulysses Moore: Maskeler Adası</a>
+            <div class="book-meta">
+                Pierdomenico Baccalario · 281 sayfa · 22.01.2026 · Okunacak
+            </div>
+        </li>
+        <li>
+            <a href="#katiraslan">Katıraslan</a>
+            <div class="book-meta">
+                Cahit Zarifoğlu · 96 sayfa · 05.02.2026 · Okunacak
+            </div>
+        </li>
+        <li>
+            <a href="#ozan-beedle">Ozan Beedle'ın Hikayeleri</a>
+            <div class="book-meta">
+                J. K. Rowling · 96 sayfa · 09.02.2026 · Okunacak
+            </div>
+        </li>
     </ul>
 
-    <!-- KİTAP 1 -->
-    <h2 id="kitap-1">Kitap Adı 1</h2>
-    <p class="book-meta">
-        <strong>Yazar:</strong> Yazar Adı <br>
-        <strong>Yayın Yılı:</strong> 20XX <br>
-        <strong>Tür:</strong> Kurgu / Kişisel Gelişim / Teknik / vb.
-    </p>
+    <!-- KİTAPLAR -->
 
+    <h2 id="ulysses-1">Ulysses Moore: Taşların Muhafızları</h2>
+    <p class="book-meta">
+        Yazar: Pierdomenico Baccalario · 256 sayfa · Okunuyor
+    </p>
     <div class="section">
         <h3>📌 Genel Özet</h3>
-        <p>
-            Kitabın ana fikrini ve genel akışını burada özetleyebilirsin.
-        </p>
+        <p>—</p>
     </div>
-
     <div class="section">
-        <h3>🧠 Temel Fikirler</h3>
-        <ul>
-            <li>Önemli fikir 1</li>
-            <li>Önemli fikir 2</li>
-            <li>Önemli fikir 3</li>
-        </ul>
+        <h3>🧠 Dikkat Çeken Noktalar</h3>
+        <ul><li>—</li></ul>
     </div>
-
     <div class="section">
-        <h3>💬 Dikkat Çeken Alıntılar</h3>
-        <ul>
-            <li>"Kitaptan bir alıntı..."</li>
-            <li>"Başka bir alıntı..."</li>
-        </ul>
+        <h3>✍️ Kişisel Yorumum</h3>
+        <p>—</p>
     </div>
 
-    <div class="section">
-        <h3>✍️ Kişisel Notlarım</h3>
-        <p>
-            Kitap sana ne kattı, hangi yönlerini beğendin veya eleştirdin?
-        </p>
-    </div>
+    <h2 id="yuan-huan">Yuan Huan'ın Kulübesi</h2>
+    <p class="book-meta">
+        Yazar: Miyase Sertbarut · 135 sayfa · Okunacak
+    </p>
 
-    <!-- KİTAP 2 -->
-    <h2 id="kitap-2">Kitap Adı 2</h2>
-    <p>Bu kitap için de aynı yapıyı kullanabilirsin.</p>
+    <h2 id="messi">Sahanın Yıldızları: Messi</h2>
+    <p class="book-meta">
+        Yazar: Harry Coninx · 114 sayfa · Okunacak
+    </p>
 
-    <!-- KİTAP 3 -->
-    <h2 id="kitap-3">Kitap Adı 3</h2>
-    <p>Yeni kitapları kopyala–yapıştır ile ekleyebilirsin.</p>
+    <h2 id="ulysses-2">Ulysses Moore: Maskeler Adası</h2>
+    <p class="book-meta">
+        Yazar: Pierdomenico Baccalario · 281 sayfa · Okunacak
+    </p>
+
+    <h2 id="katiraslan">Katıraslan</h2>
+    <p class="book-meta">
+        Yazar: Cahit Zarifoğlu · 96 sayfa · Okunacak
+    </p>
+
+    <h2 id="ozan-beedle">Ozan Beedle'ın Hikayeleri</h2>
+    <p class="book-meta">
+        Yazar: J. K. Rowling · 96 sayfa · Okunacak
+    </p>
 
     <footer>
-        © 2026 – GitHub Pages | Kitap Özetlerim
+        © 2026 – Mali'nin Muazzam Kitap Evreni 🌈📚
     </footer>
 
 </body>
